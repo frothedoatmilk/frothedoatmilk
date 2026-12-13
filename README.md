@@ -11,6 +11,6 @@ Let's keep this short and sweet:
 - 🐧 Constantly trying new things in OS land (currently pondering a jump to openSUSE)
 
 ### Things that I haven't yet put on GitHub
-- 📚 Reading so many things (currently: Nation by Terry Pratchett)
+- 📚 Reading so many things (currently: The Ministry of Time by Kaliane Bradley)
 - 🍳 Trying so, so hard to not have things stick on stainless steel
 - 📷 Aspiring nature photographer (may come to GH pages...)
